@@ -1,0 +1,8 @@
+{
+  "name": "read-email",
+  "description": "Parse and read .eml and .msg email files with token-optimized content extraction and attachment handling",
+  "version": "0.1.0",
+  "author": {
+    "name": "Keith Hung"
+  }
+}
